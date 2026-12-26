@@ -1,8 +1,10 @@
 # TuneCamp Ecosystem
 
+> 🌐 **Language**: **English** | [Italiano](README.it.md) — [Docs (EN)](https://scobru.github.io/tunecamp/) · [Documentazione (IT)](https://scobru.github.io/tunecamp/it/)
+
 Overview of the TuneCamp network of projects: **what exists, what it does, how the pieces talk, and what we're thinking of building next.**
 
-This repo holds no code and no vendored documentation — only this file. It answers "what is there" without cloning nine repos first. For anything version- or time-sensitive (endpoint lists, current behaviour, threat models), go to the source repo's own docs; the canonical set lives in [`scobru/tunecamp` → `docs/`](https://github.com/scobru/tunecamp/tree/dev/docs), in English with an Italian mirror under `docs/it/`.
+This repo holds no code and no vendored documentation — only this file (and its Italian translation [`README.it.md`](README.it.md)). It answers "what is there" without cloning nine repos first. For anything version- or time-sensitive (endpoint lists, current behaviour, threat models), go to the source repo's own docs; the canonical set lives in [`scobru/tunecamp` → `docs/`](https://github.com/scobru/tunecamp/tree/dev/docs), in English with an Italian mirror under [`docs/it/`](https://github.com/scobru/tunecamp/tree/dev/docs/it).
 
 **For agents:** read this file top to bottom before proposing changes or new ideas for any TuneCamp-adjacent project. It records decisions that are easy to contradict by accident. Find something stale here — fix it in the same change.
 
